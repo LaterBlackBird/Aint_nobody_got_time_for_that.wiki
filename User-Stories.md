@@ -64,75 +64,27 @@
 ### View daily schedules
 * As a logged in user, I want to view all daily schedules associated with a meal plan and their respective recipes.
     * While on the homepage and a meal plan has been selected:
-        * I can access the delete meal plan button
+        * I can view a list of daily schedules with their recipes
 
-### Create a channel
-* As a logged in user and creator or admin of a server, I want to be able to create a new channel.
-    * While on a server page of the site:
-        * I can add a channel by pressing a button in the server menu
-            * So I can create a channel for server members to communicate in an organized way
-### View a channel
-* As a logged in user and member of the server, I want to be able to view a channel.
-    * While on a server page of the site:
-        * I can click on a channel to view the live chat feed of that channel
-            * So I can keep in touch and communicate with other server members
-### Edit a channel
-* As a logged in user and creator or admin of a server, I want to be able to edit a channel.
-    * While on a server page of the site:
-        * I can add a edit by pressing a button in the channel navigation bar
-            * So I can edit a channel to better suit the needs of the server members
-### Delete a channel
-* As a logged in user and creator or admin of a server, I want to be able to delete a channel.
-    * While on edit page of the channel:
-        * I can delete a channel by pressing a button on the channel edit page
-            * So I can delete a channel that is no longer required by the server
+### Create a daily schedule
+* As a logged in user, I want to be able to create a new daily schedule.
+    * While on the homepage and a meal plan has been selected:
+        * I can add a daily schedule by pressing a button in the daily schedule display
 
-## Live Messages
-### Create a message
-* As a logged in user and member of a server, I want to be able to add a message to the live chat
-    * While on the live chat page of a channel:
-        * I can add a message to the chat by filling out the form and pressing send
-            * So I can add to the conversations in a meaningful way
-### View a message
-* As a logged in user and member of a server, I want to be able to view a message to the live chat instantly
-    * While on the live chat page of a channel:
-        * I can see messages appear in the feed instantly
-            * So I always see the most current conversation to craft better responses
-### Edit a message
-* As a logged in user and member of a server, I want to be able to edit a message to the live chat
-    * While on the live chat page of a channel:
-        * I can edit my message in the chat by pressing the edit icon
-            * So I can change the message to better represent what I wanted to say
-### Delete a message
-* As a logged in user and member of a server, I want to be able to delete a message to the live chat
-    * While on the live chat page of a channel:
-        * I can delete my message to the chat by pressing the delete icon
-            * So I can remove the message if it no longer represents my opinion
+### Edit a daily schedule
+* As a logged in user, I want to be able to edit a daily schedule.
+    * While on the homepage and a meal plan has been selected:
+        * I can edit a daily schedule by pressing a button in the daily schedule navigation bar
+            * So I can edit a daily schedule to better suit my needs
 
-## Direct Messages
-### Create a direct message
-* As a logged in user, I want to be able to add a direct message to a user
-    * While on the home page:
-        * I can create a message to a user by filling out the form and pressing send
-            * So I can begin a direct private conversation
-    * While on a server page:
-        * I can click on a username to then create a message to send to that user
-            * So I can begin a direct private conversation
-### View a direct message
-* As a logged in user, I want to be able to view a direct message from a user
-    * While on the home page:
-        * I can click on a direct message to view the feed
-            * So I always see the new message sent to me
-### Edit a direct message
-* As a logged in user, I want to be able to edit a direct message to a user
-    * While on the direct message page:
-        * I can edit my message in the user by pressing the edit icon
-            * So I can change the message to better represent what I wanted to say
-### Delete a direct message
-* As a logged in user, I want to be able to delete a direct message to a user
-    * While on the direct message page:
-        * I can delete my message to the user by pressing the delete icon
-            * So I can remove the message if it no longer represents my opinion
-    * While on the direct message page:
-        * I can delete a conversation to a user by pressing the delete icon in the direct messages navigation bar
-            * So I can conveniently remove a conversation I no longer need to keep available
+### Delete a daily schedule
+* As a logged in user, I want to be able to delete a daily schedule.
+    * While on the homepage and a meal plan has been selected:
+        * I can delete a daily schedule by pressing a button on the daily schedule navigation bar
+            * So I can delete a daily schedule that is no longer needed.
+
+### Add a recipe
+* As a logged in user, I want to be able to add recipes to a daily schedule.
+    * While on the homepage and a meal plan has been selected:
+        * I can search for a recipe and add it to my daily schedule
+            * So I can plan my foods for each day
