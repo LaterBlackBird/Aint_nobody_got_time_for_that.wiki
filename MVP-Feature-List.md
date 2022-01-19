@@ -18,5 +18,7 @@
 * A logged in user can edit or delete a daily schedule
   * Deleting a daily schedule does NOT delete recipes
 
+## Recipes
+* A logged in user can search for recipes to add to a daily schedule
 
 
