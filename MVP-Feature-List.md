@@ -21,4 +21,8 @@
 ## Recipes
 * A logged in user can search for recipes to add to a daily schedule
 
-
+## Stretch Goals
+* A logged in user can create, edit, and delete their own recipes
+* Each recipe will have a macronutrient breakdown
+   * So that each daily schedule will have a running total of calories, protein, fat, and carbs
+* A grocery list is generated from a completed meal plan
