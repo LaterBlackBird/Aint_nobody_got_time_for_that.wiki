@@ -15,14 +15,14 @@ This web app uses the following API routes to dynamically update the page to cre
 
 ## Meal Plans
 * A registered and authorized user will see all currently created meal plans, can create a meal plan, and then edit or delete that meal plan
-  * `GET /api/meal_plans`
+  * `GET /api/:userId/meal_plans`
   * `POST /api/meal_plans`
   * `PUT /api/meal_plans/:id`
   * `DELETE /api/meal_plans/:id`
 
 ## Daily Schedules
 * A registered and authorized user will see all currently created daily schedules once a meal plan has been selected, can create a new daily schedule, and then edit or delete that daily schedule
-  * `GET /api/meal_plans/daily_schedules`
-  * `POST /api/meal_plans/daily_schedules`
-  * `PUT /api/meal_plans/:id/daily_schedules/:id`
-  * `DELETE /api/meal_plans/:id/daily_schedules/:id`
+  * `GET /api/meal_plans/:meal_plan_id/daily_schedules`
+  * `POST /api/daily_schedules`
+  * `PUT /api/daily_schedules/:id`
+  * `DELETE /api/daily_schedules/:id`
