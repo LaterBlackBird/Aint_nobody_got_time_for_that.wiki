@@ -14,4 +14,4 @@
 ![](https://res.cloudinary.com/dd1ndszow/image/upload/v1643235704/Aint%20Nobody%20Got%20Time%20For%20That/wireframes/Search_Modal_-_Final_umc7do.png)
 
 ## Recipe Page
-![](https://res.cloudinary.com/dd1ndszow/image/upload/v1642601857/Aint%20Nobody%20Got%20Time%20For%20That/Wireframe_-_Recipe_220118_hyqmta.png)
+![](https://res.cloudinary.com/dd1ndszow/image/upload/v1643392791/Aint%20Nobody%20Got%20Time%20For%20That/wireframes/Recipe_Modal_bgupwg.png)
